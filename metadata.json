@@ -1,0 +1,6 @@
+{
+  "name": "YadakB2B Hub",
+  "description": "پلتفرم تخصصی B2B و جستجوی پیشرفته لوازم یدکی خودرو برای تعمیرگاه‌ها و بنکداران (اتصال به سپیدار و جستجوی کدهای فنی)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
